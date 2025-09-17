@@ -60,14 +60,14 @@ public class MCOptionUtils {
             while ((line = reader.readLine()) != null) {
                 int firstColonIndex = line.indexOf(':');
                 if(firstColonIndex < 0) {
-                    Log.w("QuestCraft", "No colon on line \""+line+"\", skipping");
+                    Log.w("PortalCraft", "No colon on line \""+line+"\", skipping");
                     continue;
                 }
                 sParameterMap.put(line.substring(0,firstColonIndex), line.substring(firstColonIndex+1));
             }
             reader.close();
         } catch (IOException e) {
-            Log.w("QuestCraft", "Could not load options.txt", e);
+            Log.w("PortalCraft", "Could not load options.txt", e);
         }
     }
 

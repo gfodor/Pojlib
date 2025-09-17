@@ -47,7 +47,7 @@ public class MinecraftInstances {
         }
 
         try {
-            Logger.getInstance().appendToLog("Modifying Vivecraft config for QuestCraft");
+            Logger.getInstance().appendToLog("Modifying Vivecraft config for PortalCraft");
             JsonObject obj = GsonUtils.jsonFileToObject(config.getAbsolutePath(), JsonObject.class);
 
             obj.addProperty("stereoProviderPluginID", "OPENXR");

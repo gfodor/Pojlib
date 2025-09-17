@@ -207,7 +207,7 @@ public class API {
      * @param activity Android activity object
      */
     public static void restartLauncher(Activity activity) {
-        Logger.getInstance().appendToLog("QuestCraft: Restarting launcher...");
+        Logger.getInstance().appendToLog("PortalCraft: Restarting launcher...");
         CallbackBridge.restartUnitySession(activity);
     }
 

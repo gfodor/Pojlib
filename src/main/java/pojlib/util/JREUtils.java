@@ -201,7 +201,7 @@ public class JREUtils {
 
         //Add automatically generated args
         if (API.customRAMValue) {
-            Logger.getInstance().appendToLog("QuestCraft: Setting JVM memory to " + API.memoryValue + "MB (Custom)");
+            Logger.getInstance().appendToLog("PortalCraft: Setting JVM memory to " + API.memoryValue + "MB (Custom)");
             userArgs.add("-Xms" + API.memoryValue + "M");
             userArgs.add("-Xmx" + API.memoryValue + "M");
         } else {
@@ -212,7 +212,7 @@ public class JREUtils {
             availMem *= 0.8; // Lossy, but should work...
             long allocatedRam = Math.max(availMem, 1536);
 
-            Logger.getInstance().appendToLog("QuestCraft: Setting JVM memory to " + allocatedRam + "MB");
+            Logger.getInstance().appendToLog("PortalCraft: Setting JVM memory to " + allocatedRam + "MB");
 
 
             userArgs.add("-Xms" + 1024 + "M");
@@ -309,7 +309,7 @@ public class JREUtils {
                 "-Dglfwstub.windowHeight=" + 720,
                 "-Dglfwstub.initEgl=false",
                 "-Dlog4j2.formatMsgNoLookups=true", //Log4j RCE mitigation
-                "-Dnet.minecraft.clientmodname=" + "QuestCraft",
+                "-Dnet.minecraft.clientmodname=" + "PortalCraft",
                 "-Dext.net.resolvPath=" + resConfFile,
                 "-Dsodium.checks.issue2561=false",
                 "-Dorg.sqlite.lib.path=" + ctx.getApplicationInfo().nativeLibraryDir
